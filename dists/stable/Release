@@ -1,0 +1,12 @@
+Origin: teamux
+Label: teamux
+Suite: stable
+Codename: stable
+Date: Sat, 26 Dec 2026 08:13:58 UTC
+Architectures: amd64 arm64
+Components: main
+SHA256:
+ a166b1857cd176828c0c923557aa1293ba93dd4afea8f0b91e89c87f3f78c5c6 661 main/binary-amd64/Packages
+ 6fc9b39dcbdc3cfa8fbc685e8c03449bb9e6d886315d98aaa9a7c69221674666 448 main/binary-amd64/Packages.gz
+ 7fe43c7de482a8f37d313b711892d1956852287b50c5f7cd9fb83b8a290d4fdb 661 main/binary-arm64/Packages
+ b0266b89d7a722d46439a418326c2cd0cbbdda9af62bc528772d256c9420cbdc 447 main/binary-arm64/Packages.gz
