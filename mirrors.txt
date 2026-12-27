@@ -1,0 +1,2 @@
+https://github.com/onsidequest/apt/releases/download/	type:deb priority:1
+https://onsidequest.github.io/apt/	priority:2

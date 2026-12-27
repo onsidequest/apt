@@ -15,7 +15,7 @@ Debian 12 이상이나 Ubuntu 22.04 이상이 필요합니다(arm64, amd64). 한
 sudo apt update && sudo apt install -y curl
 sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://onsidequest.github.io/apt/teamux.asc | sudo tee /etc/apt/keyrings/teamux.asc > /dev/null
-echo "deb [signed-by=/etc/apt/keyrings/teamux.asc] https://onsidequest.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/teamux.list
+echo "deb [signed-by=/etc/apt/keyrings/teamux.asc] mirror+https://onsidequest.github.io/apt/mirrors.txt stable main" | sudo tee /etc/apt/sources.list.d/teamux.list
 sudo apt update && sudo apt install -y teamux
 ```
 

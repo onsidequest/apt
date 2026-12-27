@@ -2,11 +2,11 @@ Origin: teamux
 Label: teamux
 Suite: stable
 Codename: stable
-Date: Sat, 26 Dec 2026 08:13:58 UTC
+Date: Sun, 27 Dec 2026 10:56:23 UTC
 Architectures: amd64 arm64
 Components: main
 SHA256:
- a166b1857cd176828c0c923557aa1293ba93dd4afea8f0b91e89c87f3f78c5c6 661 main/binary-amd64/Packages
- 6fc9b39dcbdc3cfa8fbc685e8c03449bb9e6d886315d98aaa9a7c69221674666 448 main/binary-amd64/Packages.gz
- 7fe43c7de482a8f37d313b711892d1956852287b50c5f7cd9fb83b8a290d4fdb 661 main/binary-arm64/Packages
- b0266b89d7a722d46439a418326c2cd0cbbdda9af62bc528772d256c9420cbdc 447 main/binary-arm64/Packages.gz
+ ff6fb5b76c3246e13ea7d170ffd7ac5c9c50a614fbf5e27efe264300b38f0876 1317 main/binary-amd64/Packages
+ 1c08e70ec246a578d69b3f7c933dfb4bcada41218091aa06ac26811d1eb4dc98 535 main/binary-amd64/Packages.gz
+ 6ed844627a46937ed529f8e24967e91691930f79cc6bcc82e6ab72d63a1b59dc 1317 main/binary-arm64/Packages
+ 264bee96291b1236621abf225db53a4d7a0b3d6f4aa066dc11b09e9692a0dcb7 535 main/binary-arm64/Packages.gz
