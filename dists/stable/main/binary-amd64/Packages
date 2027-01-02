@@ -33,3 +33,22 @@ Description: Run teams of AI coding agents in tmux
 Filename: teamux-0.1.2/teamux_0.1.2_amd64.deb
 Size: 3378160
 SHA256: b735c87c5852f33a529eb527d75c57eaad7269d21bdb893b676b45a585383aa0
+
+Package: teamux
+Version: 0.1.4
+Architecture: amd64
+Maintainer: onsidequest <onsidequest@users.noreply.github.com>
+Installed-Size: 21524
+Depends: libc6 (>= 2.31), tmux (>= 3.2)
+Suggests: fonts-noto-cjk
+Section: devel
+Priority: optional
+Homepage: https://github.com/onsidequest/homebrew-tap
+Description: Run teams of AI coding agents in tmux
+ teamux runs several Claude Code agents as a team inside tmux and shows
+ them in a pixel-art terminal UI, with optional Slack messaging.
+ .
+ Claude Code must be installed separately: https://code.claude.com
+Filename: teamux-0.1.4/teamux_0.1.4_amd64.deb
+Size: 7974864
+SHA256: 11c3ce33885848d838e6a5f04ddf2e526aad7b999162b15c9d611c9f52a655e6
